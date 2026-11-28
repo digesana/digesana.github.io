@@ -1,0 +1,35 @@
+# DigeSana
+
+> DigeSana es una app móvil (iOS y Android) de ArnoHealth S.L. para llevar un diario digestivo privado: registrar comidas (con foto del plato o de la etiqueta), síntomas digestivos y contexto del día, y preparar un informe para un profesional sanitario. Funciona en local: las fotos y los datos de salud se guardan cifrados en el teléfono, sin cuenta, sin publicidad y sin analítica de uso.
+
+Datos clave:
+- No diagnostica, no establece causas, no califica alimentos como «seguros», no calcula puntuaciones clínicas y no propone dietas de eliminación.
+- Las asociaciones entre comidas y síntomas se presentan como asociaciones temporales para comentar con un profesional.
+- Las señales de alarma interrumpen el registro y recomiendan atención médica (programada, preferente o urgente).
+- El reconocimiento de platos (modelo de visión en el dispositivo) y la lectura de etiquetas se hacen en el teléfono; el usuario confirma o corrige siempre.
+- Suscripción mensual de 6,90 € en España con prueba gratuita de 7 días para personas elegibles.
+- El contenido científico de la web cita 23 fuentes (guías clínicas, Roma IV, revisiones y estudios). Aún no tiene revisión clínica externa.
+
+## Páginas
+- [Inicio](https://digesana.com/es/)
+- [Funciones](https://digesana.com/es/funciones/): recorrido con capturas reales.
+- [Privacidad y seguridad](https://digesana.com/es/privacidad-y-seguridad/)
+- [Ayuda](https://digesana.com/es/ayuda/)
+
+## Ciencia
+- [Índice y metodología](https://digesana.com/es/ciencia/)
+- [Dispepsia funcional: qué es y cómo se clasifica](https://digesana.com/es/ciencia/dispepsia-funcional/): Los criterios de Roma IV, los dos subtipos y por qué la plenitud y la hinchazón se registran por separado.
+- [Hinchazón y distensión abdominal: no son lo mismo](https://digesana.com/es/ciencia/hinchazon-y-distension/): Una es una sensación y la otra un cambio medible. Por qué la app separa ambas y ofrece medir el perímetro.
+- [Qué alimentos se asocian a los síntomas dispépticos: lo que dice la evidencia](https://digesana.com/es/ciencia/alimentos-y-sintomas/): Grasa, trigo, cafeína, alcohol, FODMAP o comer tarde: qué hay detrás de cada uno y por qué no hay una dieta única.
+- [FODMAP, fructosa, polioles y lactosa: cómo leer una etiqueta](https://digesana.com/es/ciencia/fodmap-y-etiquetas/): Fructosa en exceso, polioles con su código E, fructanos y lactosa: dónde se esconden y qué no hay que confundir.
+- [Más allá de la comida: tránsito intestinal, ciclo menstrual, medicación y estrés](https://digesana.com/es/ciencia/transito-ciclo-y-otros-factores/): Por qué el estreñimiento, la regla, los medicamentos o la ansiedad pueden confundirse con un alimento.
+- [Señales de alarma digestivas: cuándo consultar sin esperar](https://digesana.com/es/ciencia/senales-de-alarma/): Sangre, pérdida de peso, dificultad para tragar o vómitos persistentes: qué dicen las guías y qué hace la app.
+- [Diarios de comida y síntomas: qué pueden y qué no pueden decir](https://digesana.com/es/ciencia/diarios-y-asociaciones-personales/): Lo que han aprendido los estudios con diarios y autoexperimentos, y por qué una asociación no es un diagnóstico.
+- [Bibliografía](https://digesana.com/es/bibliografia/)
+
+## Descarga y documentos
+- App Store: https://apps.apple.com/es/app/id6832074056
+- Google Play: https://play.google.com/store/apps/details?id=org.onmedic.digesana
+- Política de privacidad: https://onmedic.com/digesana/privacy/
+- Condiciones de uso: https://onmedic.com/digesana/terms/
+- Contacto: info@onmedic.com
