@@ -6,15 +6,23 @@ Datos clave:
 - No diagnostica, no establece causas, no califica alimentos como «seguros», no calcula puntuaciones clínicas y no propone dietas de eliminación.
 - Las asociaciones entre comidas y síntomas se presentan como asociaciones temporales para comentar con un profesional.
 - Las señales de alarma interrumpen el registro y recomiendan atención médica (programada, preferente o urgente).
-- El reconocimiento de platos (modelo de visión en el dispositivo) y la lectura de etiquetas se hacen en el teléfono; el usuario confirma o corrige siempre.
+- El reconocimiento de platos (modelo de visión opcional en el dispositivo, ~3,4 GB) y la lectura de etiquetas se hacen en el teléfono; se puede empezar sin descargar el modelo mediante registro manual y etiquetas. El usuario confirma o corrige siempre.
 - Suscripción mensual de 6,90 € en España con prueba gratuita de 7 días para personas elegibles.
 - El contenido científico de la web cita 23 fuentes (guías clínicas, Roma IV, revisiones y estudios). Aún no tiene revisión clínica externa.
 
 ## Páginas
 - [Inicio](https://digesana.com/es/)
 - [Funciones](https://digesana.com/es/funciones/): recorrido con capturas reales.
+- [Informe de ejemplo](https://digesana.com/es/informe-ejemplo/): datos simulados de 21 días en el formato real de DigeSana.
+- [Para profesionales](https://digesana.com/es/profesionales/): recursos descargables e imprimibles para consulta.
 - [Privacidad y seguridad](https://digesana.com/es/privacidad-y-seguridad/)
 - [Ayuda](https://digesana.com/es/ayuda/)
+
+## Guías para pacientes
+- [Índice de guías](https://digesana.com/es/guias/)
+- [¿Por qué se me hincha la barriga después de comer?](https://digesana.com/es/guias/por-que-se-hincha-la-barriga-despues-de-comer/): Factores frecuentes tras la hinchazón posprandial, qué no confundir y cómo observar tus propios patrones antes de consulta.
+- [¿Cómo saber qué alimentos me sientan mal?](https://digesana.com/es/guias/como-saber-que-alimentos-me-sientan-mal/): Cómo investigar posibles desencadenantes con método, evitando falsas culpas y dietas restrictivas innecesarias.
+- [¿Cómo hacer un diario de alimentos y síntomas?](https://digesana.com/es/guias/como-hacer-un-diario-de-alimentos-y-sintomas/): Qué conviene anotar, durante cuánto tiempo y qué errores evitar para llegar a consulta con información realmente útil.
 
 ## Ciencia
 - [Índice y metodología](https://digesana.com/es/ciencia/)
