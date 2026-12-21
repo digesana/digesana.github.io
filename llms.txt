@@ -1,6 +1,6 @@
 # DigeSana
 
-> DigeSana es una app móvil (iOS y Android) de ArnoHealth S.L. para llevar un diario digestivo privado: registrar comidas (con foto del plato o de la etiqueta), síntomas digestivos y contexto del día, y preparar un informe para un profesional sanitario. Funciona en local: las fotos y los datos de salud se guardan cifrados en el teléfono, sin cuenta, sin publicidad y sin analítica de uso.
+> DigeSana es una app móvil (iOS y Android) de [onmedic](https://onmedic.com/) para llevar un diario digestivo privado: registrar comidas (con foto del plato o de la etiqueta), síntomas digestivos y contexto del día, y preparar un informe para un profesional sanitario. Funciona en local: las fotos y los datos de salud se guardan cifrados en el teléfono, sin cuenta, sin publicidad y sin analítica de uso.
 
 Datos clave:
 - No diagnostica, no establece causas, no califica alimentos como «seguros», no calcula puntuaciones clínicas y no propone dietas de eliminación.
